@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+checkpoints/
+runs/
+yolo_data/
+output/
+old_bugloss/
+*.pt
+*.pth
+*.zip
+data/*
+!data/dataset.py
+results/*
+!results/*.json
